@@ -1,0 +1,5 @@
+node_modules/
+*.log
+shopping.db
+shopping.db-wal
+shopping.db-shm
